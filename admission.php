@@ -152,7 +152,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <div class="card p-3 shadow-sm mb-3">
                 <h5>A Day in Boarding School</h5>
                 <div class="ratio ratio-16x9">
-                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="A Day in Boarding School" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/cvQGqk9WvXc" title="A Day in Boarding School" allowfullscreen></iframe>
                 </div>
             </div>
             <div class="card p-3 shadow-sm">
