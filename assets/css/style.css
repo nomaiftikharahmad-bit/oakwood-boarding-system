@@ -1,0 +1,111 @@
+:root {
+    --navy: #0a2342;
+    --gold: #d4af37;
+    --light-bg: #f4f7fb;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-bg);
+    color: #222;
+}
+
+h1, h2, h3, .brand-title {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Lab 03: Navbar Styling & Hover Effect */
+.oak-navbar {
+    background-color: var(--navy);
+    border-bottom: 3px solid var(--gold);
+}
+
+.logo-badge {
+    background-color: var(--gold);
+    color: var(--navy);
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.tagline {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--gold);
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    transition: 0.3s ease;
+    border-radius: 4px;
+    padding: 8px 12px !important;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: var(--gold);
+    color: var(--navy) !important;
+}
+
+/* Lab 03: Box Model on Room Card */
+.room-card {
+    background: #fff;
+    border: 2px solid var(--navy);
+    border-top: 6px solid var(--gold);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Lab 04: Flexbox Facility Cards */
+.facility-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.facility-card {
+    flex: 1 1 250px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 5px solid var(--navy);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Lab 04: 7-Column Grid for Weekly Mess Menu */
+.mess-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+}
+
+.mess-day-card {
+    background: #fff;
+    border: 1px solid var(--navy);
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 0.85rem;
+}
+
+.mess-day-card h6 {
+    background-color: var(--navy);
+    color: var(--gold);
+    padding: 6px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* Lab 04: Mobile par 7 columns se 1 column */
+@media (max-width: 768px) {
+    .mess-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.oak-footer {
+    background-color: var(--navy);
+    border-top: 4px solid var(--gold);
+}
