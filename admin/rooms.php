@@ -54,9 +54,12 @@ $students = mysqli_query($conn, "SELECT id, name, roll_no, room_no FROM students
 ?>
 
 <main class="container my-4">
-    <div class="d-flex justify-content-between align-items-center mb-3">
-        <h2 class="text-primary">Warden Panel - Room Management</h2>
-        <a href="view_students.php" class="btn btn-dark">View / Edit / Delete Students</a>
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+        <h2 class="text-primary mb-0">Warden Panel - Room Management</h2>
+        <div class="d-flex gap-2">
+            <a href="notices_fees.php" class="btn btn-warning text-dark fw-semibold">Notices &amp; Fees</a>
+            <a href="view_students.php" class="btn btn-dark">View / Edit / Delete Students</a>
+        </div>
     </div>
     <?php echo $msg; ?>
 
