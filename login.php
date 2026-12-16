@@ -71,10 +71,12 @@ include 'includes/header.php';
             </div>
             <button type="submit" class="btn btn-primary w-100">Login</button>
         </form>
-        <div class="mt-3 small text-muted">
+
         <div class="text-center mt-3">
             Don't have an account? <a href="register.php" class="fw-semibold">Create Account (Register)</a>
-        </div>    
+        </div>
+
+        <div class="mt-3 small text-muted border-top pt-2">
             <strong>Demo Warden:</strong> warden@oakwood.edu.pk | Pass: <code>password</code><br>
             <strong>Demo Teacher:</strong> teacher@oakwood.edu.pk | Pass: <code>password</code>
         </div>
